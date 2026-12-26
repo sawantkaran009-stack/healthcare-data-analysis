@@ -1,0 +1,8 @@
+Patients: 300, appointments: 1200, bills: 978
+Total billed: INR 1,386,658
+Busiest department: General Medicine
+Highest billing department: Cardiology (36.0% of total)
+Overall no-show rate: 12.3%; highest: Cardiology (16.1%)
+Not yet paid (pending + insurance claims): INR 419,966 (30.3%)
+City with most patients: Pune
+K-Means segments: 3 (silhouette 0.49)
